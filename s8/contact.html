@@ -1,0 +1,132 @@
+<!--
+    Centria Edu - Basics of Web Development
+
+    Original author: Ville Heikkiniemi
+    Modified by: Liam Duchemin
+    Last modified: 2026-11-08
+
+    Based on the original course template.
+-->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" content="Ville Heikkiniemi">
+    <link rel="icon" href="favicon.ico">
+    <link rel="stylesheet" href="style.css">
+
+    <title>Centria Edu | Basics of Web Development</title>
+
+
+</head>
+
+<body>
+
+    <header>
+        <div class="container">
+            <nav>
+                <div class="logo">
+                    centria <span>edu</span>
+                </div>
+
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="#topics">Topics</a></li>
+                    <li><a href="#">About</a></li>
+                    <li><a href="gallery.html">Gallery</a></li>
+                    <li><a href="contact.html" aria-current="page">Contact</a><li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+
+        <section class="hero">
+            <div class="container">
+                <div class="hero-content">
+
+                    <span class="label">Basics of Web Development</span>
+
+                    <h1>
+                        Learn how the web works.
+                    </h1>
+
+                    <p>
+                        Start from HTML and CSS and gradually build modern,
+                        responsive and interactive web applications.
+                    </p>
+
+                    <a href="#topics" class="button">
+                        Start learning
+                    </a>
+
+                </div>
+            </div>
+        </section>
+
+        <section class="topics" id="contact">
+            <div class="container">
+
+                <h2>Contact Us</h2>
+
+                <div class="card">
+                    <form action="https://httpbin.org/post" method="post">
+                        <p>Please complete the form below. Fields marked with an asterisk (*) are required.</p>
+                        <br>
+                        <label for="nom">Name * :</label>
+                        <input type="text" id="nom" name="nom" autocomplete="name" required minlength="2" maxlength="80" aria-describedby="nom-help">
+                        <small id="nom-help">Must be between 2 and 80 characters.</small>
+                        <br><br>
+
+                        <label for="email">Email address * :</label>
+                        <input type="email" id="email" name="email" autocomplete="email" required maxlength="120" placeholder="anexample@example.com" aria-describedby="email-help">
+                        <small id="nom-help">Must be smaller than 120 characters.</small>
+                        <br><br>
+
+                        <label for="number">Phone number (optional) :</label>
+                        <input type="tel" id="number" name="number" autocomplete="tel" pattern="[+]?[0-9]{7,15}$" aria-describedby="phone-help" placeholder="+47734495087">
+                        <small id="phone-help">Enter 7 to 15 digits with an optional + at the beginning. Do not use spaces or hyphens.</small>
+                        <br><br>
+
+                        <label for="subject">Subject * :</label>
+                        <select id="subject" name="subject" required>
+                            <option value="">Choose a subject</option>
+                            <option value="feedback">Feedback</option>
+                            <option value="question">Question</option>
+                            <option value="other">Other</option>
+                        </select>
+                        <br><br>
+
+                        <fieldset>
+                            <legend>Preferred contact method * :</legend>
+                            <input type="radio" id="method-email" name="method" value="email" required>
+                            <label for="method-email">Email</label>
+                            <input type="radio" id="method-phone" name="method" value="phone" required>
+                            <label for="method-phone">Phone</label>
+                        </fieldset>
+                        <br>
+
+                        <label for="message">Message * :</label>
+                        <textarea id="message" name="message" required minlength="20" maxlength="1000" placeholder="Type your message here..." aria-describedby="message-help"></textarea>
+                        <small id="message-help">Must be between 20 and 1000 characters.</small>
+                        <br><br>
+
+                        <button type="submit">Send</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 Centria Edu</p>
+        </div>
+    </footer>
+
+</body>
+</html>
